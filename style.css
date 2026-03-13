@@ -44,15 +44,12 @@ main {
         border-radius: 20px;
     }
     a {
+        text-decoration: none;
         background-color: yellow;
         color: #222;
         padding: 10px;
     }
 }
-.link-sem-linha {
-    text-decoration: none;
-}
-
 footer {
     background-color: #000;
     color: yellow;
